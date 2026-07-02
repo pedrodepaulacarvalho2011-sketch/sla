@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nosso Universo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-glow glow-1"></div>
+    <div class="background-glow glow-2"></div>
+    <div class="background-hearts" aria-hidden="true">
+      <span class="petal petal-1">🌸</span>
+      <span class="petal petal-2">💗</span>
+      <span class="petal petal-3">🌷</span>
+      <span class="petal petal-4">💖</span>
+      <span class="petal petal-5">🌼</span>
+      <span class="petal petal-6">🩷</span>
+    </div>
+
+    <div class="cursor-hearts" id="cursorHearts"></div>
+    <div class="overlay" id="overlay"></div>
+    <div class="image-carousel carousel-left" aria-hidden="true"></div>
+    <div class="image-carousel carousel-right" aria-hidden="true"></div>
+
+    <main class="page-shell">
+      <section class="screen active" id="home">
+        <div class="card hero-card">
+          <p class="eyebrow">Meu universo é você</p>
+          <h1>Você quer mesmo entrar no meu coração? ❤️</h1>
+          <div class="button-row">
+            <button class="btn btn-yes" id="yesBtn">💖 Siimmm ❤️🥰</button>
+            <button class="btn btn-no" id="noBtn">🤮😭 Não</button>
+          </div>
+          <p class="tiny-message" id="noMessage">Escolha com carinho...</p>
+        </div>
+      </section>
+
+      <section class="screen" id="welcome">
+        <div class="card welcome-card">
+          <p class="eyebrow">Boas-vindas</p>
+          <h2>Oi, meu amor ❤️</h2>
+          <p>
+            Se você está lendo isso, é porque eu queria criar algo especial,
+            algo que fosse só nosso.
+          </p>
+          <p>
+            Aqui estão os pedaços do nosso tempo, da nossa história e do meu
+            carinho por você.
+          </p>
+          <button class="link-pill" type="button" data-target="counter">Continuar</button>
+        </div>
+      </section>
+
+      <section class="screen" id="counter">
+        <div class="card">
+          <p class="eyebrow">Estamos juntos desde</p>
+          <h2>❤️ 10/10/2025 ❤️</h2>
+          <div class="counter-grid">
+            <div class="counter-box"><span id="years">0</span><small>Anos</small></div>
+            <div class="counter-box"><span id="months">0</span><small>Meses</small></div>
+            <div class="counter-box"><span id="days">0</span><small>Dias</small></div>
+            <div class="counter-box"><span id="hours">0</span><small>Horas</small></div>
+            <div class="counter-box"><span id="minutes">0</span><small>Minutos</small></div>
+            <div class="counter-box"><span id="seconds">0</span><small>Segundos</small></div>
+          </div>
+          <button class="link-pill" type="button" data-target="timeline">Próximo</button>
+        </div>
+      </section>
+
+      <section class="screen" id="timeline">
+        <div class="card">
+          <p class="eyebrow">Linha do tempo</p>
+          <h2>Nossa história em flashes</h2>
+          <div class="timeline">
+            <article class="timeline-card">
+              <h3>📍 Como nos conhecemos</h3>
+              <p>Ahhhh o setimo ano... E pensar que você me achava insurpotavel, e agora estamos aqui, namorando! E pensar que eu quase mudei de sala imagina se isso tivesse acontecido?</p>
+            </article>
+            <article class="timeline-card">
+              <h3>📍 Primeiro encontro</h3>
+              <p>Você ja parou pra pensar que o nosso primeiro encontro de verdade mesmo, foi no guanabara? Mesmo com o amancio la, foi a nossa primeira vez em que fomos a um lugar, juntos onde nos ficamos sem a presença de ninguém (ou quase sem ninguém kkkkkkkk).</p>
+            </article>
+            <article class="timeline-card">
+              <h3>📍 Primeiro beijo</h3>
+              <p>Sendo sincero, não foi muito bem como eu esperava kkkkkkkkk, até porque você mesmo disse que não queria mas ainda sim, foi um momento inesquecível e muito magico pra mim...🩷</p>
+            </article>
+            <article class="timeline-card">
+              <h3>📍 Pedido de namoro</h3>
+              <p>Você não tem ideia o quanto que eu fiquei nervoso e com veregonha naquela hora kkkkkkkkkkkkk, mas deu tudo certo mesmo a zoe quase atrapalhando meu plano foi meio com precionado pela suas amigas mas so fez eu ver que eu tinha era que ter feito isso antes...</p>
+            </article>
+            <article class="timeline-card today-card">
+              <h3>📍 Hoje</h3>
+              <p>E ate hoje, eu continuo te amando cada vez mais e pra sempre🩷🩷🩷.</p>
+            </article>
+          </div>
+          <button class="link-pill" type="button" data-target="gallery">Próximo</button>
+        </div>
+      </section>
+
+      <section class="screen" id="gallery">
+        <div class="card">
+          <p class="eyebrow">Galeria</p>
+          <h2>Polaroids do nosso amor</h2>
+          <div class="gallery-grid">
+            <button class="polaroid" type="button" data-title="Nosso primeiro sorriso" data-caption="Uma memória que ainda me faz sorrir." data-image="images/18.jpeg">
+              <img src="images/18.jpeg" alt="Nosso primeiro sorriso" />
+              <span>💛</span>
+            </button>
+            <button class="polaroid" type="button" data-title="Nosso encontro" data-caption="O começo de tudo, com muita ternura." data-image="images/20.jpeg">
+              <img src="images/20.jpeg" alt="Nosso encontro" />
+              <span>🩷</span>
+            </button>
+            <button class="polaroid" type="button" data-title="Nosso beijo" data-caption="O tipo de momento que merece ser guardado com carinho." data-image="images/22.jpeg">
+              <img src="images/22.jpeg" alt="Nosso beijo" />
+              <span>💚</span>
+            </button>
+            <button class="polaroid" type="button" data-title="Nossa viagem" data-caption="A beleza de viver algo só nosso." data-image="images/6.jpeg">
+              <img src="images/6.jpeg" alt="Nossa viagem" />
+              <span>🖤</span>
+            </button>
+            <button class="polaroid" type="button" data-title="Nosso dia especial" data-caption="Mais um motivo para eu te amar." data-image="images/17.jpeg">
+              <img src="images/17.jpeg" alt="Nosso dia especial" />
+              <span>💗</span>
+            </button>
+            <button class="polaroid" type="button" data-title="Mais uma lembrança" data-caption="Cada foto guarda um pedacinho de nós." data-image="images/3.jpeg">
+              <img src="images/3.jpeg" alt="Mais uma lembrança" />
+              <span>💕</span>
+            </button>
+          </div>
+          <button class="link-pill" type="button" data-target="letter">Próximo</button>
+        </div>
+      </section>
+
+      <section class="screen" id="letter">
+        <div class="card letter-card">
+          <p class="eyebrow">Carta</p>
+          <h2>Para você, com todo o meu amor</h2>
+          <p>
+            Você é a calma no meio do caos, a alegria nos dias mais simples e o melhor motivo para eu querer continuar.
+          </p>
+          <p>
+            Eu gosto de cada detalhe seu, de cada conversa, de cada momento em que nosso mundo parece se encaixar perfeitamente.
+          </p>
+          <p>
+            Eu sonho com o que ainda vamos viver, com as risadas, os abraços e os lugares que ainda vamos compartilhar.
+          </p>
+          <p>
+            Obrigada por fazer da minha vida um lugar muito mais feliz.
+          </p>
+          <button class="link-pill" type="button" data-target="final-screen">Próximo</button>
+        </div>
+      </section>
+
+      <section class="screen" id="final-screen">
+        <div class="card final-card">
+          <p class="eyebrow">Final</p>
+          <button class="btn btn-yes final-btn" id="finalBtn">💖 Eu te amo muito minha princesa ❤️</button>
+          <div style="display: flex; gap: 40px; justify-content: center; margin-top: 50px; flex-wrap: wrap;">
+            <img src="images/25.jpg" alt="Imagem final 25" style="width: 280px; height: 280px; border-radius: 16px; object-fit: cover;" />
+            <img src="images/26.jpg" alt="Imagem final 26" style="width: 280px; height: 280px; border-radius: 16px; object-fit: cover;" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="secret-panel">
+      <button class="heart-btn" id="heartBtn" aria-label="Easter egg do coração">💗</button>
+    </div>
+
+    <div class="modal hidden" id="modal" role="dialog" aria-modal="true">
+      <div class="modal-content">
+        <button class="modal-close" id="closeModal">×</button>
+        <h3 id="modalTitle">Momento especial</h3>
+        <p id="modalCaption">Uma lembrança doce.</p>
+        <div class="modal-media" id="modalMedia"></div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
